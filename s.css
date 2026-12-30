@@ -31,3 +31,5 @@ dialog.z{margin:auto;padding:0;border:0;background:none;max-width:96vw;max-heigh
 @media(max-width:374px){.lk{grid-template-columns:1fr}.lk>*{grid-column:1!important}.lk button{height:48px}.ver button{padding:0 8px;font-size:14px}#palco .mexe [data-mexe=perto],#palco .mexe [data-mexe=longe]{display:none}}
 @media(max-height:700px) and (min-width:1000px){h1{font-size:34px}.placa{padding-block:20px}.placa>p{margin-top:10px}.med{margin-top:12px}.placa .pr{margin-top:10px}.pr strong{font-size:32px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+.local{background:var(--c)}.local .topo{padding:64px var(--lado) 26px}.local h2{margin-bottom:8px}.local .topo p{max-width:60ch}#palco{background:#cbc6b9!important}
